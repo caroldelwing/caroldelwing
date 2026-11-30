@@ -1,16 +1,15 @@
-## Hi there 👋
+### Hey there :whale:
 
-<!--
-**caroldelwing/caroldelwing** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm an engineer and tech enthusiast on a forever-learning DevOps journey. 
 
-Here are some ideas to get you started:
+Find out more about me & what I've been doing:
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🌱 Learning all things **DevOps** and **Cloud**
+- 🔭 I’m currently studying Python and Go
+- 💬 Ping me about **DevOps**, **Python**, **AWS**, **Kubernetes**, **Docker**, **AI**
+- :wink: Let's talk! Reach me at hello@caroldelwing.com
+- :national_park: Fun fact: I'm a nature and hike lover
+
+<div id="header" align="left">
+  <img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExNjI3NzIwYzg4OGEzNWY3ODQ1M2I1NThhZGE0MjlhNGExZjQwYTA5NyZlcD12MV9pbnRlcm5hbF9naWZzX2dpZklkJmN0PWc/rCQTCy4rvuxR6/giphy-downsized-large.gif" width="700" height="300"/>
+</div>
